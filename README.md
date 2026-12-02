@@ -2,7 +2,7 @@
 
 Script em Python, executado no terminal, que organiza os arquivos de uma pasta em subpastas separadas por extensão (`.pdf`, `.png`, `.xlsx`...). Cada operação é registrada em um arquivo de log e, ao final, o programa mostra um resumo na tela.
 
-Projeto de estudo, feito para praticar manipulação de arquivos e pastas em Python. O enunciado do exercício está em [`documentacao.txt`](Organizador%20de%20Arquivos/documentacao.txt).
+Projeto de estudo, feito para praticar manipulação de arquivos e pastas em Python.
 
 ## O que o programa faz
 
